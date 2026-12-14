@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3f6">
+  <title>Happy Birthday, Dhruvi ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#e99bb5;--deep:#b85e80;--rose:#f7dce6;--cream:#fffaf6;--ink:#59434c;--muted:#987d87}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.2;background-image:radial-gradient(#e6a9bc 1px,transparent 1px);background-size:23px 23px}
+    button{font:inherit;cursor:pointer}
+    .music-btn{position:fixed;right:16px;top:16px;z-index:20;border:1px solid #edc7d4;background:#fffaf2ed;color:var(--deep);border-radius:999px;padding:10px 14px;box-shadow:0 8px 24px #9d66751a}
+    .hero{min-height:100svh;display:grid;place-items:center;padding:85px 20px 65px;text-align:center;position:relative;background:radial-gradient(ellipse at 50% 38%,#fff 0,#fff5f7 48%,#fbe5ec 100%)}
+    .hero-card{max-width:850px}.eyebrow,.kicker{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--deep);font-weight:700}
+    h1{font:600 clamp(3.5rem,10vw,7.5rem)/.98 "Playfair Display",serif;color:#b85e80;margin:20px 0 15px}
+    h1 em{font-weight:500}.hero-sub{font:600 clamp(1.3rem,3vw,1.8rem) "Caveat",cursive;color:#8d6978;margin:0 auto 24px}
+    .hero-note{max-width:520px;line-height:1.8;color:var(--muted);margin:0 auto 28px}
+    .btn{border:0;border-radius:999px;padding:13px 23px;background:var(--deep);color:white;box-shadow:0 9px 22px #b85e8033;transition:.25s}
+    .btn:hover{transform:translateY(-3px)}.btn.light{background:#fff;color:var(--deep);border:1px solid #edc7d4;box-shadow:none}
+    .doodle{position:absolute;font-size:clamp(1.5rem,4vw,3rem);animation:float 4s ease-in-out infinite;opacity:.8}
+    .d1{left:8%;top:19%}.d2{right:9%;top:23%;animation-delay:1s}.d3{left:15%;bottom:16%;animation-delay:2s}.d4{right:15%;bottom:13%;animation-delay:.5s}
+    @keyframes float{50%{transform:translateY(-15px) rotate(8deg)}}
+    .scroll{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.18em;color:#b28d9a}
+    section{padding:82px 20px}.wrap{max-width:1050px;margin:auto}
+    .kicker{text-align:center}h2{font:600 clamp(2.2rem,6vw,3.7rem) "Playfair Display",serif;text-align:center;color:#9f526f;margin:12px 0 14px}
+    .intro{text-align:center;color:var(--muted);max-width:620px;line-height:1.8;margin:0 auto 36px}
+    .note-card,.letter{max-width:760px;margin:auto;background:#fff;border:1px solid #f2d9e2;border-radius:24px;padding:clamp(25px,5vw,48px);box-shadow:0 18px 50px #9c5d7512;position:relative}
+    .note-card:after{content:"♡";position:absolute;right:24px;top:10px;font-size:2rem;color:#edb7c9}
+    .note-card p{font:500 clamp(1.25rem,2.8vw,1.65rem)/1.65 "Caveat",cursive;color:#795a68;margin:0}
+    .signature{font:600 1.6rem "Caveat",cursive;color:var(--deep);text-align:right;margin-top:20px}
+    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:center}
+    .polaroid{background:#fff;padding:12px 12px 18px;box-shadow:0 13px 30px #76505c20;transform:rotate(-2deg);transition:.3s}
+    .polaroid:nth-child(even){transform:rotate(2deg)}.polaroid:hover{transform:rotate(0) translateY(-7px)}
+    .polaroid img{width:100%;height:310px;object-fit:cover;display:block;background:#fbe8ee}
+    .polaroid figcaption{font:600 1.3rem "Caveat",cursive;text-align:center;color:#966578;padding-top:12px}
+    .together{max-width:560px;margin:38px auto 0;transform:rotate(1deg)}
+    .together img{height:390px;object-position:center 40%}
+    .video-wrap{max-width:760px;margin:auto;background:#fff;padding:12px;border-radius:24px;box-shadow:0 18px 50px #9c5d751c;border:1px solid #f2d9e2}
+    video{width:100%;max-height:650px;display:block;border-radius:16px;background:#f6e5eb}
+    .video-caption{text-align:center;font:500 1.35rem "Caveat",cursive;color:#95677a;margin:17px 0 5px}
+    .cake-area{text-align:center;background:linear-gradient(135deg,#fff4f7,#fffaf5);border-radius:28px;padding:35px 15px}
+    .cake{position:relative;width:210px;height:175px;margin:42px auto 15px;cursor:pointer;transition:.2s}
+    .cake:hover{transform:scale(1.04)}.cake-top{position:absolute;top:40px;left:12px;width:186px;height:45px;border-radius:50%;background:#f6c6d6;border:3px solid #eaa5bc;z-index:2}
+    .cake-body{position:absolute;top:62px;left:12px;width:186px;height:95px;border-radius:0 0 22px 22px;background:repeating-linear-gradient(90deg,#f4bfd0 0 22px,#f9d9e3 22px 44px);border:3px solid #eaa5bc;border-top:0}
+    .icing{position:absolute;top:72px;left:12px;width:186px;height:20px;background:#fff3f5;border-radius:0 0 50% 50%;z-index:3}
+    .candle{position:absolute;top:0;left:97px;width:15px;height:48px;background:repeating-linear-gradient(45deg,#fff 0 5px,#eaa5bc 5px 10px);border-radius:5px;z-index:4}
+    .flame{position:absolute;top:-22px;left:1px;width:13px;height:20px;background:#ffc45c;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 0 20px #ffc45c;animation:flicker .7s infinite alternate}
+    .flame.off{display:none}@keyframes flicker{to{transform:rotate(-45deg) scale(.8);opacity:.75}}
+    .cake-hint{color:var(--muted);font-size:.9rem}
+    .hidden-message{max-width:650px;margin:22px auto 0;background:white;border:1px solid #f0d1dc;border-radius:20px;padding:25px;line-height:1.8;display:none;animation:pop .5s ease}
+    .hidden-message.show{display:block}@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .letter{text-align:center}.letter p{line-height:1.9;color:#806673}
+    footer{text-align:center;padding:35px 20px 55px;color:#a17f8d;font:500 1.2rem "Caveat",cursive}
+    .heart{position:fixed;bottom:-30px;z-index:10;pointer-events:none;animation:rise 7s linear forwards;opacity:.7}
+    @keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+    .reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.visible{opacity:1;transform:none}
+    .countdown{display:inline-block;background:#fff;border:1px solid #f0d1dc;border-radius:18px;padding:12px 20px;color:#a45b78;font-weight:700;letter-spacing:.04em;margin:0 auto 22px}
+    @media(max-width:700px){section{padding:65px 17px}.gallery{grid-template-columns:1fr 1fr;gap:13px}.polaroid img{height:225px}.together img{height:330px}.d1{left:4%}.d2{right:4%}}
+    @media(max-width:390px){.gallery{grid-template-columns:1fr}.polaroid img{height:330px}}
+  </style>
+</head>
+<body>
+  <audio id="bgMusic" loop>
+    <!-- Add your own audio file as assets/music.mp3, then uncomment the line below. -->
+    <!-- <source src="assets/music.mp3" type="audio/mpeg"> -->
+  </audio>
+  <button class="music-btn" id="musicButton" type="button">♫ Music: off</button>
+
+  <header class="hero" id="top">
+    <span class="doodle d1">♡</span><span class="doodle d2">✿</span>
+    <span class="doodle d3">୨୧</span><span class="doodle d4">✧</span>
+    <div class="hero-card">
+      <div class="eyebrow">a little surprise made just for you</div>
+      <h1>Happy Birthday,<br><em>Dhruvi!</em></h1>
+      <p class="hero-sub">A little website, a lot of love &amp; appreciation ♡</p>
+      <div class="countdown" id="countdown">Counting down to your day...</div>
+      <p class="hero-note">Three years of friendship, countless little moments, and one very special person who deserves to be celebrated.</p>
+      <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your surprise ♡</button>
+    </div>
+    <div class="scroll">SCROLL DOWN FOR YOUR SURPRISE ↓</div>
+  </header>
+
+  <section id="letter">
+    <div class="wrap reveal">
+      <div class="kicker">a note from me to you</div>
+      <h2>First things first...</h2>
+      <p class="intro">Some things deserve more than a simple birthday text.</p>
+      <div class="note-card">
+        <p>Heyyyy, first of all, Happy Birthday to you, Dhruviiiiiiiii! ♡<br><br>
+        We have completed almost 3 years of our friendship and tbh, you were always out there helping me many times and guiding me towards the good. So I just want to thank you for always being available. I genuinely wish you get the best from this world, because you deserve it.<br><br>
+        Keep being your lovely self, keep smiling, and keep making life a little more interesting. And please don't let this birthday make you too mature. We still need the fun version of you! 😂</p>
+        <div class="signature">— from your friend ♡</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="memories" style="background:#fff5f7">
+    <div class="wrap reveal">
+      <div class="kicker">little moments, big memories</div>
+      <h2>Our little gallery ♡</h2>
+      <p class="intro">Nine spaces for your favourite Dhruvi pictures. Add your photos using the simple instructions in the README file.</p>
+      <div class="gallery" id="gallery">
+        <figure class="polaroid"><img src="assets/dhruvi-1.jpg" alt="Dhruvi photo 1"><figcaption>Pretty little moment ♡</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-2.jpg" alt="Dhruvi photo 2"><figcaption>Just Dhruvi things</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-3.jpg" alt="Dhruvi photo 3"><figcaption>Main character energy ✨</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-4.jpg" alt="Dhruvi photo 4"><figcaption>A favourite frame</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-5.jpg" alt="Dhruvi photo 5"><figcaption>Pretty as always</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-6.jpg" alt="Dhruvi photo 6"><figcaption>Little sunshine ☀</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-7.jpg" alt="Dhruvi photo 7"><figcaption>Another lovely memory</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-8.jpg" alt="Dhruvi photo 8"><figcaption>Too iconic</figcaption></figure>
+        <figure class="polaroid"><img src="assets/dhruvi-9.jpg" alt="Dhruvi photo 9"><figcaption>And one more ♡</figcaption></figure>
+      </div>
+      <figure class="polaroid together">
+        <img src="assets/our-memory.webp" alt="A photo of us together">
+        <figcaption>One for the friendship album ♡</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="wrap reveal">
+      <div class="kicker">a little something special</div>
+      <h2>Made just for you 🎀</h2>
+      <p class="intro">Because some wishes are better watched than read.</p>
+      <div class="video-wrap">
+        <video controls playsinline preload="metadata" poster="assets/our-memory.webp">
+          <source src="assets/birthday-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p class="video-caption">Press play. This one's for you, Dhruvi ♡</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cake">
+    <div class="wrap reveal">
+      <div class="kicker">make a little birthday wish</div>
+      <h2>A cake for the birthday girl!</h2>
+      <div class="cake-area">
+        <p class="intro" style="margin-bottom:0">Tap the cake to blow out the candle and unlock a tiny surprise.</p>
+        <div class="cake" id="cakeButton" role="button" tabindex="0" aria-label="Tap to blow out the candle">
+          <div class="candle"><div class="flame" id="flame"></div></div>
+          <div class="cake-top"></div><div class="cake-body"></div><div class="icing"></div>
+        </div>
+        <p class="cake-hint">tap the cake ♡</p>
+        <div class="hidden-message" id="surprise">
+          <strong>Surprise, Dhruvi! 💗</strong><br>
+          I hope this year brings you peaceful days, exciting opportunities, genuine happiness and all the little things you've been wishing for. You deserve so much good. And remember, your friend is always cheering for you!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="final-note">
+    <div class="wrap reveal">
+      <div class="kicker">one last thing...</div>
+      <h2>Here's to more years ♡</h2>
+      <div class="letter">
+        <p>Almost 3 years down, and hopefully many more to go. Thank you for being someone I could count on, for helping me out, and for guiding me when I needed it.</p>
+        <p>May this new chapter be full of laughter, good people, unexpected wins and memories worth keeping. Stay the same Dhruvi (well, maybe a little less annoying 😂).</p>
+        <p style="font:600 1.7rem 'Caveat',cursive;color:#b85e80">Happy Birthday once again, Dhruviiii! ♡</p>
+        <button class="btn light" onclick="sprinkleHearts()">One more sprinkle of happiness ✨</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>made with care, just for Dhruvi · 16.12.2026 ♡</footer>
+
+  <script>
+    // Countdown to 16 December 2026, local device time.
+    const target = new Date(2026, 11, 16, 0, 0, 0);
+    const countdown = document.getElementById("countdown");
+    function updateCountdown(){
+      const now = new Date();
+      const diff = target - now;
+      if(diff <= 0){ countdown.textContent = "It's your day! Happy Birthday! ♡"; return; }
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      countdown.textContent = `${days}d  ${hours}h  ${mins}m  ${secs}s until your birthday`;
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+
+    // Keep missing photo slots neat until the user adds the nine image files.
+    document.querySelectorAll("#gallery img").forEach(img => {
+      img.addEventListener("error", () => {
+        const frame = img.parentElement;
+        img.style.display = "none";
+        const placeholder = document.createElement("div");
+        placeholder.className = "placeholder";
+        placeholder.innerHTML = "<div><span>♡</span>Add this photo<br><small>" + img.alt + "</small></div>";
+        frame.insertBefore(placeholder, frame.querySelector("figcaption"));
+      }, {once:true});
+    });
+
+    // Interactive birthday candle.
+    function blowCandle(){
+      document.getElementById("flame").classList.add("off");
+      document.getElementById("surprise").classList.add("show");
+      document.querySelector(".cake-hint").textContent = "Wish made! May it come true ♡";
+      sprinkleHearts();
+    }
+    document.getElementById("cakeButton").addEventListener("click", blowCandle);
+    document.getElementById("cakeButton").addEventListener("keydown", e => {
+      if(e.key === "Enter" || e.key === " "){e.preventDefault();blowCandle();}
+    });
+
+    // Gentle floating hearts.
+    function sprinkleHearts(){
+      const symbols = ["♡","♥","✿","✧"];
+      for(let i=0;i<18;i++){
+        const el = document.createElement("span");
+        el.className = "heart";
+        el.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+        el.style.left = Math.random()*100 + "vw";
+        el.style.fontSize = (14 + Math.random()*20) + "px";
+        el.style.animationDuration = (5 + Math.random()*4) + "s";
+        el.style.color = ["#d77f9e","#e9a6bd","#c98ca4"][Math.floor(Math.random()*3)];
+        document.body.appendChild(el);
+        setTimeout(()=>el.remove(),9500);
+      }
+    }
+
+    // Reveal sections as they enter the screen.
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}
+      });
+    }, {threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Music is optional. Add assets/music.mp3 and uncomment its source in the audio tag.
+    const audio = document.getElementById("bgMusic");
+    const musicButton = document.getElementById("musicButton");
+    let musicOn = false;
+    musicButton.addEventListener("click", async () => {
+      if(!audio.querySelector("source")){
+        alert("Add your chosen song as assets/music.mp3, then uncomment the audio source line in index.html.");
+        return;
+      }
+      if(!musicOn){
+        try{await audio.play();musicOn=true;musicButton.textContent="♫ Music: on";}
+        catch(e){alert("Your browser couldn't start the music. Try pressing play again.");}
+      }else{audio.pause();musicOn=false;musicButton.textContent="♫ Music: off";}
+    });
+  </script>
+</body>
+</html>
